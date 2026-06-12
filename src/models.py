@@ -113,7 +113,7 @@ class User(SQLModel, table=True):
     state: str
     country: str = Field(default="USA")
     postal_code: str
-    avatar_url: str = Field(default=DEFAULT_AVATAR_URL, max_length=255)
+    avatar_url: str = Field(default=DEFAULT_AVATAR_URL, max_length=2048)
     status: UserStatus = Field(default=UserStatus.ACTIVE)
     created_at: datetime = Field(default_factory=utc_now, nullable=False)
     updated_at: datetime = Field(
